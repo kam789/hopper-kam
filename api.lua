@@ -186,3 +186,12 @@ if minetest.get_modpath("wine") then
 	})
 end
 
+if core.get_modpath("techage") then
+	for _, name in ipairs({"techage:sieve0", "techage:sieve1", "techage:sieve2", "techage:sieve3"}) do
+		hopper:add_container({
+			-- top: Cannot take. The gravel sieve outputs items by dropping them.
+			{"bottom", name, "src"},
+			{"side", name, "src"},
+		})
+	end
+end
