@@ -36,18 +36,21 @@ Special case: The "filter all" option will cause the sorter to attempt to send *
 
 #### Built-in mod compatibility
 
-The following nodes are supported out-of-the-box. "above"/"below"/"side" describe the location of the hopper.
+The following nodes are supported out-of-the-box. "above"/"below"/"side" describe the location of the node from the hopper perspective.
 
  * `default:furnace`
-     * Above: routed to the input slot
-     * Below: routed to the output slots
+     * Above: routed to the output slots
+     * Below: routed to the input slot
      * Sides: routed to the fuel slot
  * `default:chest(_locked)`, `protector:chest`
      * All sides: routed to the main slot
  * `wine:wine_barrel`
-     * Above: routed to the destination slots
-     * Below: routed to the source slot
-     * Sides: routed to the source slot
+     * Above: routed to the output slots
+     * Below: routed to the input slot
+     * Sides: routed to the input slot
+ * `techage:sieve*`
+     * Below and sides: to sieve input
+     * Above (implicit): capture dropped outputs
 
 ### Advanced settings
 
